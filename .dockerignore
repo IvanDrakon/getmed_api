@@ -1,0 +1,12 @@
+env/
+__pycache__/
+
+
+.gitignore
+deploy.sh
+plaintext
+  **
+  !Dockerfile
+  !requirements.txt
+  !main.py
+  !**/*.py
